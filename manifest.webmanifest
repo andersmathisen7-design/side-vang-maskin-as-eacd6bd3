@@ -1,0 +1,25 @@
+{
+  "name": "Vang Maskin AS",
+  "short_name": "Vang Maskin",
+  "description": "Vang Maskin AS jobber med grunnarbeid i Vang i Valdres. Skal du bygge eller gjøre noe med tomten? Ta kontakt for en prat om oppdraget.",
+  "lang": "nb",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#9c4221",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
